@@ -1,0 +1,10 @@
+project_id = "bobuqvfnogqsvffdmdzc"
+
+[functions.generate-intervention]
+verify_jwt = false
+
+[functions.elevenlabs-scribe-token]
+verify_jwt = false
+
+[functions.classroom-rehearsal]
+verify_jwt = false
